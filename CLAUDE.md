@@ -1,0 +1,1 @@
+- remember when you do a git commit, don't mention claude anywhere in the commit meessage or use claude as co-author, make the commit message convetional in nature
